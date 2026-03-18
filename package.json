@@ -24,12 +24,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/USERNAME/still-to-reel.git"
+    "url": "git+https://github.com/DifTorHeSmushma/still-to-reel.git"
   },
   "bugs": {
-    "url": "https://github.com/USERNAME/still-to-reel/issues"
+    "url": "https://github.com/DifTorHeSmushma/still-to-reel/issues"
   },
-  "homepage": "https://github.com/USERNAME/still-to-reel#readme",
+  "homepage": "https://github.com/DifTorHeSmushma/still-to-reel#readme",
   "dependencies": {
     "yargs": "^17.7.2"
   },

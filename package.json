@@ -1,0 +1,39 @@
+{
+  "name": "still-to-reel",
+  "version": "0.1.0",
+  "description": "Convert a still PNG into an Instagram Reel MP4 with Ken Burns zoom — one command, no config.",
+  "main": "lib/reel-generator.js",
+  "bin": {
+    "still-to-reel": "bin/still-to-reel"
+  },
+  "scripts": {
+    "test": "node test/basic.js"
+  },
+  "keywords": [
+    "instagram",
+    "reel",
+    "video",
+    "ffmpeg",
+    "ken-burns",
+    "cli",
+    "social-media",
+    "content-creator",
+    "mp4"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/USERNAME/still-to-reel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/USERNAME/still-to-reel/issues"
+  },
+  "homepage": "https://github.com/USERNAME/still-to-reel#readme",
+  "dependencies": {
+    "yargs": "^17.7.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
